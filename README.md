@@ -1,2 +1,20 @@
-# Police-FIR-Record-Management
-A C-based Police FIR Record Management System featuring secure login, file-based record storage, and CRUD operations. Users can add, search, view, and delete FIR and convict records through a menu-driven console interface, demonstrating file handling and data management in C.
+# Police FIR Record Management System
+
+A C-based console application for managing FIR and convict records.
+
+## Features
+- Add FIR records
+- Search records
+- View all records
+- Delete records
+- Login authentication
+
+## Default Login
+Username: user
+Password: pass
+
+## Compile
+gcc police-records.c -o police-records
+
+## Run
+./police-records
